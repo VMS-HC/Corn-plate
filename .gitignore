@@ -44,7 +44,7 @@ fp-info-cache
 
 .kinotes/
 *.zip
-!production/hotplate-gerbers.zip
+!hotplate-v1-gerbers.zip
 *.log
 *.rpt
 * (1).*
