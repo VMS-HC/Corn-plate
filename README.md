@@ -3,7 +3,12 @@
 <img src=https://cdn.hackclub.com/01a1e6c6-2583-77c3-b98d-470c38249ab9/Screenshot%202026-11-16%203.05.32%20PM.png alt="image"/>
 
 <h1>Hotplate</h1>
-<p>Just a simple..ish hot plate that can get up to 250C!</p>
+<p>
+  
+  Just a simple..ish hot plate that can get up to 250C! Remixed and largely changed from
+  [here][repo]. Some features are an RTD probe and TC probe for temp and all the software is taken from the [original][repo] repo! TYSM and keep making!
+
+</p>
 
 <h4> <a href=https://github.com/VMS-HC/Corn-plate>View Demo</a> <span> · </span> <a href="https://github.com/Bobert3D/Corn-plate/blob/master/README.md"> Documentation </a> <span> · </span> <a href="https://github.com/VMS-HC/Corn-plate/issues?q=sort%3Aupdated-desc+is%3Aissue+state%3Aopen+"> Report Bug </a> <span> · </span> <a href="https://github.com/VMS-HC/Corn-plate/issues?q=sort%3Aupdated-desc+is%3Aissue+state%3Aopen+"> Request Feature </a> </h4>
 
@@ -123,3 +128,5 @@ Project Link: [https://github.com/VMS-HC/Corn-Bit](https://github.com/VMS-HC/Cor
 Use this section to mention useful resources and libraries that you have used in your projects.
 
 - [Thanks to all the Hack Club staff and especially Rudy at Fabricate YSWS!](Kicad docs and Hack Club)
+
+[repo]: https://github.com/ikajdan/reflow-hot-plate/tree/main#hardware
