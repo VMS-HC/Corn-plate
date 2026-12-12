@@ -49,4 +49,4 @@ hotplate-v1-gerbers
 *.log
 *.rpt
 * (1).*
-
+*/Production
