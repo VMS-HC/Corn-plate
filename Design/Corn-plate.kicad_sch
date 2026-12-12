@@ -521,7 +521,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Crystal_GND24"
+		(symbol "Device:Crystal"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -530,21 +533,19 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "Y"
-				(at 3.175 5.08 0)
+				(at 0 3.81 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "Crystal_GND24"
-				(at 3.175 3.175 0)
+			(property "Value" "Crystal"
+				(at 0 -3.81 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -565,7 +566,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Four pin crystal, GND on pins 2 and 4"
+			(property "Description" "Two pin crystal"
 				(at 0 0 0)
 				(effects
 					(font
@@ -592,10 +593,10 @@
 					(hide yes)
 				)
 			)
-			(symbol "Crystal_GND24_0_1"
+			(symbol "Crystal_0_1"
 				(polyline
 					(pts
-						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+						(xy -2.54 0) (xy -1.905 0)
 					)
 					(stroke
 						(width 0)
@@ -607,31 +608,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 0) (xy -2.032 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -1.27) (xy -2.032 1.27)
+						(xy -1.905 -1.27) (xy -1.905 1.27)
 					)
 					(stroke
 						(width 0.508)
@@ -654,43 +631,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 3.556) (xy 0 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.81) (xy 0 -3.556)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -1.27) (xy 2.032 1.27)
+						(xy 1.905 -1.27) (xy 1.905 1.27)
 					)
 					(stroke
 						(width 0.508)
@@ -700,8 +641,20 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.905 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "Crystal_GND24_1_1"
+			(symbol "Crystal_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 1.27)
@@ -721,7 +674,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 5.08 270)
+					(at 3.81 0 180)
 					(length 1.27)
 					(name "2"
 						(effects
@@ -731,42 +684,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3984,12 +3901,6 @@
 		(uuid "50e50699-f2a3-4f4c-aa8d-0cfbaf4fb385")
 	)
 	(junction
-		(at 31.75 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6cb38882-0eeb-4eff-a05d-31423cd5434b")
-	)
-	(junction
 		(at 95.25 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4223,7 +4134,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 90.17) (xy 31.75 97.79)
+			(xy 31.75 90.17) (xy 31.75 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5013,16 +4924,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 97.79) (xy 40.64 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8cd24ae8-81b6-4ae6-8799-a94dc62c73f4")
-	)
-	(wire
-		(pts
 			(xy 151.13 26.67) (xy 151.13 30.48)
 		)
 		(stroke
@@ -5223,16 +5124,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 105.41) (xy 69.85 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5afc273-e39d-4905-9dc0-1f55279f25ce")
-	)
-	(wire
-		(pts
 			(xy 219.71 119.38) (xy 223.52 119.38)
 		)
 		(stroke
@@ -5343,16 +5234,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 97.79) (xy 31.75 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c36807ec-7aff-49d9-b47a-93235a84a639")
-	)
-	(wire
-		(pts
 			(xy 196.85 124.46) (xy 212.09 124.46)
 		)
 		(stroke
@@ -5420,16 +5301,6 @@
 			(type default)
 		)
 		(uuid "cdd53295-77d0-4d67-86c4-4fa8461894f1")
-	)
-	(wire
-		(pts
-			(xy 69.85 97.79) (xy 50.8 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce313aa9-2f29-4290-b5cf-e79e4ba73f1e")
 	)
 	(wire
 		(pts
@@ -6429,7 +6300,7 @@
 				)
 			)
 		)
-		(property "Value" "10pF"
+		(property "Value" "22pF"
 			(at 38.1 85.09 90)
 			(effects
 				(font
@@ -6758,80 +6629,6 @@
 			(project "Corn-plate"
 				(path "/4ed62d8d-e28a-452f-9540-83cf1635afda"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Crystal_GND24")
-		(at 45.72 97.79 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "25942238-05a7-41d2-a950-a9e65573d893")
-		(property "Reference" "Y1"
-			(at 58.42 91.3698 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Crystal_GND24"
-			(at 58.42 93.9098 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Crystal:Crystal_SMD_5032-4Pin_5.0x3.2mm"
-			(at 45.72 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 45.72 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Four pin crystal, GND on pins 2 and 4"
-			(at 45.72 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1fa8d59f-4a73-4b16-9e5f-b6e4e2a03734")
-		)
-		(pin "2"
-			(uuid "cbfa24d8-eb01-44f1-8d0a-7f4200e2192f")
-		)
-		(pin "3"
-			(uuid "109c6798-943e-4895-bf0b-d42cbfb6feb4")
-		)
-		(pin "4"
-			(uuid "629de823-6640-4ebe-88b4-0e86718533f6")
-		)
-		(instances
-			(project "Corn-plate"
-				(path "/4ed62d8d-e28a-452f-9540-83cf1635afda"
-					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -8323,72 +8120,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 69.85 105.41 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "865616f0-2da1-4051-96b2-fe6f798b8e13")
-		(property "Reference" "#PWR011"
-			(at 69.85 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "13b7ce91-13ff-4cb2-9ff3-8e77dfc75c17")
-		)
-		(instances
-			(project "Corn-plate"
-				(path "/4ed62d8d-e28a-452f-9540-83cf1635afda"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VDD")
 		(at 68.58 30.48 0)
 		(unit 1)
@@ -8482,7 +8213,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Package_QFP_AKL:LQFP-48_7x7mm_P0.5mm"
+		(property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm"
 			(at 130.81 109.22 0)
 			(effects
 				(font
@@ -9936,6 +9667,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Crystal")
+		(at 45.72 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "daa31755-c54b-4de7-85a0-149b305d8ae8")
+		(property "Reference" "Y1"
+			(at 49.53 96.5199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Crystal"
+			(at 49.53 99.0599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Crystal:Crystal_HC49-4H_Vertical"
+			(at 45.72 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 45.72 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Two pin crystal"
+			(at 45.72 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9a43b8fc-0766-496e-9354-c916d766ba87")
+		)
+		(pin "2"
+			(uuid "b684226e-5785-404d-8bb3-8ec753a4ea1c")
+		)
+		(instances
+			(project ""
+				(path "/4ed62d8d-e28a-452f-9540-83cf1635afda"
+					(reference "Y1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 95.25 177.8 180)
 		(unit 1)
@@ -10424,15 +10225,15 @@
 		(fields_autoplaced yes)
 		(uuid "f4fc29af-3247-49d2-8f13-f6c1d1453b54")
 		(property "Reference" "C3"
-			(at 38.1 110.49 90)
+			(at 38.1 97.79 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "10pF"
-			(at 38.1 113.03 90)
+		(property "Value" "22pF"
+			(at 38.1 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
