@@ -50,3 +50,4 @@ fp-info-cache
 /Production/
 !/Design/fab
 !/Design/fab/gerbers.zip
+!/Design/hotplate/fab/gerbers.zip
