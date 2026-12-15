@@ -52,3 +52,4 @@ fp-info-cache
 !/Design/fab/gerbers.zip
 !/Design/hotplate/fab/gerbers.zip
 !Design/hotplate/fab/
+!Design/Corn-plate.step
