@@ -53,4 +53,13 @@ JST_03,Part,1,0.13,0.13,https://www.digikey.com/en/products/detail/jst-sales-ame
 2k2,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/RC0805FR-072K2L/727676?s=N4IgjCBcpgbFoDGUAuAnArgUwDQgPZQDaIAzAJykBM5IAungA4pQgDK6AlgHYDmIAXzxUADAA4ArAhDJI6bHkKQSVAHRUABAGsA8gAsAtgGd6TFpBABVbpxQ6AZgFksAQyMY0WQUJDxoITgATVgBaMBEQM1ZIkBQAT0YvC28gA,,Grant,,53,R16,R_0805_2012Metric,311-2.20KCRTR-ND
 Heatsink_Pad_2Pin,Part,1,2.47,2.47,https://www.digikey.com/en/products/detail/boyd-laconia-llc/7109D-TRG/5054159?s=N4IgTCBcDaIOwEYAMBOAIgegCoCUDiAwlgLQByaIAugL5A,,Grant,,69,HS1,Heatsink_AAVID_573300D00010G_TO-263,7109D/TRGTR-ND
 RTD1000,Part,1,29.99,29.99,https://www.matterhackers.com/store/l/slice-engineering-rtd-pt1000-high-temperature-thermistor/sk/ME2FG5NZ?srsltid=AY6E962MaVOimGXSA8MWRQrMfmD4nSe4zXCH9xI_w8yNI69DifuPmxFNEwA,,Grant,,71,RTD1000,,
-Total,,,,119.28,,,,,,,,
+PCB,PCB,1,40.41,40.41,https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010,,Grant,,72,PCB,PCB,PCB
+PCB,PCB,1,18.60,18.60,https://oshpark.com/uploads/VZVsMURZ,,Grant,,72,PCB,PCB,PCB
+JLCPCB shipping,Shipping,1,24.82,24.82,https://cart.jlcpcb.com/shopcart/cart,,Grant,Shipping was only ups as Christmas and the other options were obsine price.,73,Shipping,Shipping,
+Digikey Shipping,Shipping,1,,,https://www.digikey.com/en/,,Grant,,,,,
+Tax,Tax or fee,1,8.75,8.75,,,Grant,,,,,
+BL-B2141K,Part,2,0.10,0.20,https://www.digikey.com/en/products/detail/american-bright-optoelectronics-corporation/BL-B2141K/22486926?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJmoHYAOEAXQIAcAXKEAZQ4CcAlgDsA5iAC%2BBcnQQhkkdNnxFSFAKxgw6pqxCdufIWMkEALPGjzUmXAWKQyYOgAZyseHoOReAkeIlAoA,,Grant,Green,,,,2007-BL-B2141K-ND
+WP424EDT,Part,2,0.32,0.64,https://www.digikey.com/en/products/detail/kingbright/WP424EDT/3084138?s=N4IgTCBcDaIOoAUAsYkFEAiAVEBdAvkA,,Grant,Orange,,,,WP424EDT-ND
+OLED Screen,Part,1,8.73,8.73,https://www.digikey.com/en/products/detail/winstar-display/WEA012864DWPP3N00003/20533255?s=N4IgTCBcDaIMpwCIEYDMAGAbAAgPIBkBRRbdAOgE4cBLAOwGMALbZMADgA9MAWbASTABhEAF0AvkA,,Grant,OLED,,,,4863-WEA012864DWPP3N00003-ND
+Tactile switch,Part,5,0.27,1.35,https://www.digikey.com/en/products/detail/littelfuse-c-k/PTS645SM70-2-LFS/3861377?s=N4IgTCBcDaIAoBUDKA2ALAViQWQOwAYwAZAMSRAF0BfIA,,Grant,Switch,,,,CKN10923-ND
+Total,,,,222.78,,,,,,,,
