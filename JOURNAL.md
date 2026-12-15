@@ -3,7 +3,7 @@ title: "HEAT!!!"
 github: "https://github.com/VMS-HC/Corn-plate"
 description: "A CORN OF THE HEAT!!"
 created_at: "2026-10-27"
-total_time: "33h 6m"
+total_time: "37h 36m"
 ---
 
 # October 27, 2026: STARTED!!
@@ -93,3 +93,14 @@ YAYAYAYYA ITS DONE...well PCB is lol not the BOM and repo lol.
  So basically I ended up needing a 4 layer board which was kinda nice but also harder bc its more tracks but otherwise I loved it and now I'm gonna do the last few things and ship!
 
 **Total time spent: 48m**
+
+# December 15, 2026: sooo
+<!-- fabricate:entry 6421 -->
+
+So in the weeks I didn't work on this I basically did lol...Today I fixed and added non-discontinued parts so it isn't a hassle lol and then reduced some price and finalized the repo with the og repo's code and credited the og repo!!!
+
+![](https://fabricate.hackclub-assets.com/02e9f77cc3121a80ee1ef3d1bbcf0dd4265473ff2151ac6447e12c04b0627157/image-png/Screenshot%202026-12-15%2010.00.37%20AM.png)
+![](https://fabricate.hackclub-assets.com/1a9bcd147f3a6adcd2cd24d176c2e2222c0c40156e6a5a6b0294a5f4961f7819/image-png/Screenshot%202026-12-15%2010.00.28%20AM.png)
+![](https://fabricate.hackclub-assets.com/10ab297234a456b915f48f2cf2265352df39f3fbb2ecef6c52c0d4bf8cb95e8e/image-png/Screenshot%202026-12-15%209.51.52%20AM.png)
+
+**Total time spent: 4h 30m**
