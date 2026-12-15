@@ -6,7 +6,7 @@
 <p>
   
   Just a simple..ish hot plate that can get up to 250C! Remixed and largely changed from
-  [here][repo]. Some features are an RTD probe and TC probe for temp and all the software is taken from the [original][repo] repo! TYSM and keep making!
+  [here][repo] along with the front control board PCB that I DID not change and same with the case/frame as it was a clear design. I did change from cratch the control board motherboard and the hotplate PCB along with some art and a few lines of code but all code was copied from the og repo! Some features are an RTD probe and TC probe for temp and all the software is taken from the [original][repo] repo! TYSM and keep making!
 
 </p>
 
